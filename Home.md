@@ -1,5 +1,5 @@
 # Welcome to the Pirates14 wiki!
-This repository made by PIRATES team members (Robocon 2015 Egypt's champions, 2016 2nd runner ups and 2017 quarter final qualifiers)
+This repository made by PIRATES team members (Robocon 2015 Egypt's champions, 2016 runner ups and 2017 quarter final qualifiers)
  
 Controlling the Robot using two arm cortex-m4 (tiva c) microcontrollers and one arduino mega.
 Based on SPI communication between the three
@@ -15,7 +15,6 @@ System Includes:
 	        - 2 IR sensors
 		- 10 Motors
 		- 3 Pistons
-
 
 
 
